@@ -24,7 +24,7 @@ El `id` es el sitio en el árbol: **1** es la persona del centro, **2** su padre
 | Campo | Qué es |
 |---|---|
 | `nombre` | Nombre con los dos apellidos |
-| `corto` | Cómo sale en el árbol, si el nombre es largo |
+| `corto` | Cómo sale en el árbol, si el nombre es largo. De la quinta generación para atrás, si no se pone, sale el nombre y el primer apellido |
 | `nacimiento`, `muerte` | Años |
 | `vivo` | `true` o `false`, para forzarlo |
 | `seguridad` | `s` con papel (por defecto) · `p` probable: sale rayado · `h` pista: sale solo con el contorno |

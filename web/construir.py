@@ -62,6 +62,13 @@ def rama_de(i):
     return {2: "r1", 3: "r3", 4: "r1", 5: "r2", 6: "r3", 7: "r4"}[j]
 
 
+def corto_de(i, p):
+    """De la quinta generación para atrás las celdas son estrechas: nombre y primer apellido."""
+    if p.get("corto") or i < 32: return p.get("corto", "")
+    m = re.match(r"(\S+) ((?:del?|de la|de los) )?(\S+)", p["nombre"])
+    return m.group(0) if m and m.group(0) != p["nombre"] else ""
+
+
 RAMAS = F.get("ramas") or {f"r{k - 3}": ENTRADA[k]["nombre"].split()[-2 if len(ENTRADA[k]["nombre"].split()) > 2 else -1]
                            for k in (4, 5, 6, 7) if k in ENTRADA}
 VIVOS = {i for i, p in ENTRADA.items() if como_vivo(p)}
@@ -70,7 +77,7 @@ for i, p in sorted(ENTRADA.items()):
     vivo = i in VIVOS
     dato = p.get("dato") or "–".join(str(x) for x in (p.get("nacimiento"), p.get("muerte")) if x)
     PERS.append(dict(
-        id=str(i), n=p["nombre"], c=p.get("corto", ""), dato="" if vivo else dato, seg=p.get("seguridad", "s"),
+        id=str(i), n=p["nombre"], c=corto_de(i, p), dato="" if vivo else dato, seg=p.get("seguridad", "s"),
         padre=str(2 * i) if 2 * i in ENTRADA else None, madre=str(2 * i + 1) if 2 * i + 1 in ENTRADA else None,
         of="" if vivo else p.get("oficio", ""),
         bio="De los vivos, aquí solo va el nombre." if vivo else p.get("bio", ""),
