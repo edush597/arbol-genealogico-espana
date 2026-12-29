@@ -1,0 +1,135 @@
+{
+  "titulo": "Los Cifuentes Arroyo (ejemplo)",
+  "entrada": "Una familia inventada de Sigüenza, Atienza y Jadraque, para enseñar cómo queda la web. Ninguna de estas personas ha existido.",
+  "portadilla": { "doc": "d6", "pie": "Sigüenza desde el aire en 1956. Instituto Geográfico Nacional." },
+  "ramas": { "r1": "Cifuentes", "r2": "Molina", "r3": "Arroyo", "r4": "Bermejo" },
+
+  "personas": [
+    { "id": 1, "nombre": "Lucía Cifuentes Arroyo", "corto": "Lucía", "vivo": true },
+    { "id": 2, "nombre": "Andrés Cifuentes Molina", "nacimiento": 1958 },
+    { "id": 3, "nombre": "Pilar Arroyo Bermejo", "nacimiento": 1960 },
+
+    { "id": 4, "nombre": "Tomás Cifuentes Ruiz", "nacimiento": 1925, "muerte": 1998, "nace_en": "Jadraque", "oficio": "Empleado de banca",
+      "bio": "Hijo único del maestro de Jadraque. Se fue a Guadalajara a los dieciocho años.", "hermanos": [] },
+    { "id": 5, "nombre": "Carmen Molina Sanz", "nacimiento": 1928, "muerte": 2011, "nace_en": "Atienza", "oficio": "Modista",
+      "bio": "Quedó huérfana de padre a los diez años. La crió su madre, Agustina, con la tienda de la plaza.", "hermanos": ["Marcelino Molina Sanz", "Felisa Molina Sanz"] },
+    { "id": 6, "nombre": "Julián Arroyo Peña", "nacimiento": 1930, "muerte": 2004, "nace_en": "Sigüenza", "oficio": "Ferroviario",
+      "bio": "Entró en el ferrocarril en 1948. Su madre es la pista más floja del árbol." },
+    { "id": 7, "nombre": "Rosario Bermejo Gil", "nacimiento": 1933, "muerte": 2019, "nace_en": "Sigüenza", "oficio": "Sus labores",
+      "bio": "De su madre solo se sabe el apellido, Gil, por el segundo apellido de Rosario.", "hermanos": ["Anselmo Bermejo Gil"] },
+
+    { "id": 8, "nombre": "Eusebio Cifuentes Lozano", "nacimiento": 1893, "muerte": 1961, "nace_en": "Sigüenza", "oficio": "Maestro",
+      "bio": "Maestro de la escuela de niños de Jadraque desde 1915. Es la persona con más papeles: escalafones, traslados, jubilación y esquela.",
+      "hermanos": ["Benigna Cifuentes Lozano"] },
+    { "id": 9, "nombre": "Vicenta Ruiz Ortega", "nacimiento": 1896, "muerte": 1970, "nace_en": "Jadraque", "oficio": "Sus labores",
+      "bio": "Sale en la esquela de su marido como «doña Vicenta Ruiz Ortega»." },
+    { "id": 10, "nombre": "Marcelino Molina Herranz", "nacimiento": 1899, "muerte": 1938, "nace_en": "Atienza", "oficio": "Comerciante",
+      "bio": "Tenía una tienda de tejidos en la plaza de Atienza. Murió en 1938." },
+    { "id": 11, "nombre": "Agustina Sanz del Olmo", "nacimiento": 1901, "muerte": 1985, "nace_en": "Atienza", "oficio": "Comerciante",
+      "bio": "Siguió con la tienda después de enviudar. En el anuario del comercio sale como «Viuda de Molina»." },
+    { "id": 12, "nombre": "Froilán Arroyo Cuesta", "nacimiento": 1898, "muerte": 1975, "seguridad": "p", "oficio": "Labrador",
+      "bio": "Probable: un Froilán Arroyo vive en 1930 en la calle donde nació Julián, pero falta el papel que diga que es su padre." },
+    { "id": 13, "nombre": "Benita Peña", "seguridad": "h", "vivo": false,
+      "bio": "Pista: el nombre sale de un árbol hecho por otra persona, sin fuente. Sin comprobar." },
+    { "id": 14, "nombre": "Anselmo Bermejo Vela", "nacimiento": 1902, "muerte": 1980, "nace_en": "Medinaceli", "oficio": "Carpintero",
+      "bio": "Llegó a Sigüenza desde Medinaceli hacia 1925." },
+
+    { "id": 16, "nombre": "Gregorio Cifuentes Marín", "nacimiento": 1861, "muerte": 1930, "nace_en": "Sigüenza", "oficio": "Labrador",
+      "bio": "El más antiguo con partida. Su bautismo nombra a los cuatro abuelos, que quedan por buscar.", "hermanos": ["Manuel Cifuentes Marín"] },
+    { "id": 17, "nombre": "Petra Lozano Esteban", "nacimiento": 1865, "muerte": 1941, "nace_en": "Medinaceli", "oficio": "Sus labores",
+      "bio": "Natural de Medinaceli, según el padrón de 1920." }
+  ],
+
+  "bodas": [
+    { "anio": 1889, "lugar": "Sigüenza", "personas": [16, 17] },
+    { "anio": 1921, "lugar": "Jadraque", "personas": [8, 9] }
+  ],
+
+  "lugares": [
+    { "nombre": "Sigüenza", "lat": 41.069, "lon": -2.641, "cuando": "Desde 1861", "foto": "d6",
+      "texto": "De aquí salen los Cifuentes. El bautismo de 1861, las quintas de 1882 y el padrón de 1920 son de esta ciudad." },
+    { "nombre": "Atienza", "lat": 41.198, "lon": -2.870, "cuando": "1899–1950", "foto": "d7",
+      "texto": "El pueblo de los Molina y los Sanz, con la tienda de la plaza." },
+    { "nombre": "Jadraque", "lat": 40.926, "lon": -2.927, "cuando": "1915–1958",
+      "texto": "Aquí fue maestro Eusebio durante más de cuarenta años." },
+    { "nombre": "Medinaceli", "lat": 41.172, "lon": -2.434, "cuando": "Siglo XIX",
+      "texto": "De Medinaceli vinieron Petra Lozano y Anselmo Bermejo." },
+    { "nombre": "Guadalajara", "lat": 40.633, "lon": -3.167, "cuando": "Desde 1943",
+      "texto": "La capital, adonde fueron bajando todos." }
+  ],
+
+  "documentos": [
+    { "id": "d1", "archivo": "bautismo-1861.jpg", "titulo": "Bautismo de Gregorio", "anio": 1861, "lugar": "Sigüenza", "personas": [16], "tipo": "manuscrito",
+      "pie": "La partida da los padres y los cuatro abuelos: con un solo papel se suben dos generaciones.", "credito": "Documento inventado para el ejemplo" },
+    { "id": "d2", "archivo": "quintas-1882.jpg", "titulo": "Alistamiento de 1882", "anio": 1882, "lugar": "Sigüenza", "personas": [16], "tipo": "impreso",
+      "pie": "Los boletines provinciales publicaban la lista de mozos con el nombre de sus padres y lo que alegaba cada uno.", "credito": "Documento inventado para el ejemplo" },
+    { "id": "d3", "archivo": "padron-1920.jpg", "titulo": "Padrón de 1920, calle Mayor, 14", "anio": 1920, "lugar": "Sigüenza", "personas": [16, 17, 8], "tipo": "manuscrito",
+      "pie": "Un padrón enseña la casa entera: edad, oficio, pueblo de origen y quién estaba ausente.", "credito": "Documento inventado para el ejemplo" },
+    { "id": "d4", "archivo": "escalafon-1920.jpg", "titulo": "Eusebio en el escalafón de maestros", "anio": 1920, "lugar": "Jadraque", "personas": [8], "tipo": "impreso",
+      "pie": "Fecha de nacimiento, año de ingreso y escuela.", "credito": "Documento inventado para el ejemplo" },
+    { "id": "d5", "archivo": "esquela-1961.jpg", "titulo": "Esquela de Eusebio", "anio": 1961, "lugar": "Guadalajara", "personas": [8, 9, 4, 5], "tipo": "impreso",
+      "pie": "La esquela nombra a la viuda, al hijo, a la nuera y a la hermana.", "credito": "Documento inventado para el ejemplo" },
+    { "id": "d6", "archivo": "siguenza-desde-el-aire-1956-ign.jpg", "titulo": "Sigüenza desde el aire, 1956", "anio": 1956, "lugar": "Sigüenza", "tipo": "foto",
+      "pie": "Foto real del vuelo americano de 1956-57. Se baja con scripts/ign-fotos-aereas.py.", "credito": "Instituto Geográfico Nacional, CC BY 4.0" },
+    { "id": "d7", "archivo": "atienza-desde-el-aire-1956-ign.jpg", "titulo": "Atienza desde el aire, 1956", "anio": 1956, "lugar": "Atienza", "tipo": "foto",
+      "pie": "Foto real del vuelo americano de 1956-57.", "credito": "Instituto Geográfico Nacional, CC BY 4.0" }
+  ],
+
+  "eventos": [
+    { "fecha": "12-03-1861", "anio": 1861, "texto": "Bautismo de Gregorio, hijo de Manuel Cifuentes, labrador natural de Atienza, y de Josefa Marín.", "personas": [16], "lugares": ["Sigüenza"], "fuente": "Libro de bautismos, n.º 41 (ejemplo inventado)" },
+    { "fecha": "06-02-1882", "anio": 1882, "texto": "Gregorio sale en el alistamiento con el número 38. Talla, 1,640. Alega ser hijo de padre sexagenario.", "personas": [16], "lugares": ["Sigüenza"], "fuente": "*Boletín Oficial de la provincia*, núm. 16 (ejemplo inventado)" },
+    { "fecha": "1889", "anio": 1889, "texto": "Boda de Gregorio y Petra.", "personas": [16, 17], "lugares": ["Sigüenza"], "fuente": "Índice de matrimonios (ejemplo inventado)", "dudoso": true },
+    { "fecha": "04-05-1893", "anio": 1893, "texto": "Nace Eusebio. La fecha sale del escalafón de maestros, no de una partida.", "personas": [8], "lugares": ["Sigüenza"], "fuente": "Escalafón del Magisterio de 1920 (ejemplo inventado)" },
+    { "fecha": "1915", "anio": 1915, "texto": "Eusebio gana la oposición y recibe la escuela de niños de Jadraque.", "personas": [8], "lugares": ["Jadraque"], "fuente": "*Gaceta*, relación de maestros (ejemplo inventado)" },
+    { "fecha": "1920", "anio": 1920, "texto": "Padrón: en la calle Mayor, 14, viven Gregorio, Petra y su hija Benigna. Eusebio figura «ausente en Jadraque».", "personas": [16, 17, 8], "lugares": ["Sigüenza"], "fuente": "Padrón municipal, hoja 23 (ejemplo inventado)" },
+    { "fecha": "1921", "anio": 1921, "texto": "Boda de Eusebio y Vicenta.", "personas": [8, 9], "lugares": ["Jadraque"], "fuente": "Nota de sociedad en la prensa provincial (ejemplo inventado)" },
+    { "fecha": "1929", "anio": 1929, "texto": "El anuario del comercio trae en Atienza: «Tejidos: Molina (Marcelino)».", "personas": [10], "lugares": ["Atienza"], "fuente": "*Anuario industrial y artístico de España* (ejemplo inventado)" },
+    { "fecha": "1930", "anio": 1930, "texto": "Un Froilán Arroyo, labrador, vive en la calle donde ese año nace Julián. No dice que sea su padre.", "personas": [12], "lugares": ["Sigüenza"], "fuente": "Censo electoral (ejemplo inventado)", "dudoso": true },
+    { "fecha": "1940", "anio": 1940, "texto": "El anuario trae ahora «Tejidos: Viuda de Molina». Con dos años seguidos se fecha la muerte de Marcelino.", "personas": [11, 10], "lugares": ["Atienza"], "fuente": "Anuario del comercio (ejemplo inventado)" },
+    { "fecha": "1948", "anio": 1948, "texto": "Julián entra de mozo en la estación.", "personas": [6], "lugares": ["Sigüenza"], "fuente": "Lo cuenta la familia: pista, sin papel (ejemplo inventado)", "dudoso": true },
+    { "fecha": "14-11-1961", "anio": 1961, "texto": "Muere Eusebio, maestro jubilado, a los 68 años. La esquela nombra a su mujer, a su hijo Tomás, a su nuera Carmen y a su hermana Benigna.", "personas": [8, 9, 4, 5], "lugares": ["Guadalajara"], "fuente": "Esquela en la prensa (ejemplo inventado)" }
+  ],
+
+  "capitulos": [
+    { "titulo": "Los Cifuentes de Sigüenza", "cuando": "1861–1930", "donde": "Sigüenza",
+      "historias": [
+        { "titulo": "Una partida que sube dos generaciones", "cuando": "1861", "lugar": "Sigüenza", "personas": [16],
+          "resumen": "El bautismo de Gregorio da sus padres y sus cuatro abuelos.",
+          "texto": "El papel más antiguo de la familia es el bautismo de Gregorio, de marzo de 1861. Dice que su padre, Manuel, era labrador y había nacido en Atienza.\n\nComo casi todas las partidas de la época, nombra también a los cuatro abuelos. Por eso la búsqueda sigue en Atienza, y no en Sigüenza.",
+          "documentos": ["d1"] },
+        { "titulo": "El mozo número 38", "cuando": "1882", "lugar": "Sigüenza", "personas": [16],
+          "resumen": "Las quintas dicen quiénes eran los padres, cuánto medía y qué alegó.",
+          "texto": "A los veintiún años, Gregorio salió en la lista de mozos del boletín de la provincia. Medía 1,640 y alegó que su padre tenía más de sesenta años.\n\nEse dato sitúa el nacimiento de Manuel antes de 1822.",
+          "documentos": ["d2"] },
+        { "titulo": "La casa de la calle Mayor", "cuando": "1920", "lugar": "Sigüenza", "personas": [16, 17, 8],
+          "resumen": "El padrón enseña a toda la casa, y a quien faltaba.",
+          "texto": "En 1920 la casa tenía tres personas y un ausente. Petra aparece como natural de Medinaceli: es la única pista de dónde buscar a los Lozano.\n\nEl hijo, Eusebio, figura «ausente en Jadraque». Ya era maestro.",
+          "documentos": ["d3", "d6"] }
+      ] },
+    { "titulo": "El maestro de Jadraque", "cuando": "1915–1961", "donde": "Jadraque y Guadalajara",
+      "historias": [
+        { "titulo": "Cuarenta años en el escalafón", "cuando": "1915–1958", "lugar": "Jadraque", "personas": [8],
+          "resumen": "Los maestros dejan rastro de toda su vida.",
+          "texto": "Los maestros son de las personas que más papel dejan: oposiciones, traslados, escalafón y jubilación. El escalafón de 1920 da la fecha de nacimiento de Eusebio, que no estaba en ningún otro sitio.",
+          "documentos": ["d4"] },
+        { "titulo": "La esquela", "cuando": "1961", "lugar": "Guadalajara", "personas": [8, 9, 4, 5],
+          "resumen": "Una esquela nombra a la familia entera.",
+          "texto": "La esquela de 1961 confirma de una vez el nombre de la viuda, el del hijo, el de la nuera y el de una hermana de la que no había noticia.",
+          "documentos": ["d5"] }
+      ] },
+    { "titulo": "La tienda de Atienza", "cuando": "1929–1940", "donde": "Atienza",
+      "historias": [
+        { "titulo": "De «Molina (Marcelino)» a «Viuda de Molina»", "cuando": "1929–1940", "lugar": "Atienza", "personas": [10, 11],
+          "resumen": "Dos anuarios del comercio fechan una muerte.",
+          "texto": "El anuario del comercio de 1929 trae la tienda de tejidos a nombre de Marcelino. El de 1940 la trae como «Viuda de Molina».\n\nSin partida de defunción, los dos anuarios acotan la muerte entre esos años.",
+          "documentos": ["d7"] }
+      ] }
+  ],
+
+  "falta": [
+    "**Quién fue la madre de Rosario.** Solo se sabe el apellido, Gil. Lo diría la partida de nacimiento de Rosario, de 1933.",
+    "**Si Froilán Arroyo es el padre de Julián.** Vive en su calle en 1930, pero ningún papel los une. Hasta entonces, «probable».",
+    "**Benita Peña.** El nombre viene de un árbol ajeno sin fuente. Es una pista y así sale en el árbol, solo con el contorno.",
+    "**Los abuelos de Gregorio.** El bautismo de 1861 los nombra: toca buscar en Atienza."
+  ]
+}

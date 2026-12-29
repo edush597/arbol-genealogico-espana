@@ -1,0 +1,6 @@
+# Los datos de tu familia no se suben. Trabaja siempre dentro de mi-familia/
+mi-familia/
+evidencias/
+*.pdf
+__pycache__/
+.DS_Store
